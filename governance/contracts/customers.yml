@@ -1,0 +1,10 @@
+dataset: customers
+owner: Head of E-Commerce
+freshness_days: 1
+columns:
+  customer_id: {type: integer, required: true, unique: true}
+  email: {type: string, required: true, unique: true, pattern: '^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$'}
+  first_name: {type: string, required: true}
+  country: {type: string, required: true, allowed: [AT, DE, CH]}
+  created_at: {type: date, required: true}
+  marketing_opt_in: {type: string, allowed: ['yes', 'no']}

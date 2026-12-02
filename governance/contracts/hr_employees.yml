@@ -1,0 +1,8 @@
+dataset: hr_employees
+owner: Head of HR
+freshness_days: 30
+columns:
+  employee_id: {type: string, required: true, unique: true}
+  gross_salary_eur: {type: integer, required: true, min: 0}
+  iban: {type: string, required: true, pattern: '^AT\d{2}( ?\d{4}){4}$'}
+  birth_date: {type: date, required: true}

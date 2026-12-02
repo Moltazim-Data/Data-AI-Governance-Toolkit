@@ -1,0 +1,9 @@
+dataset: orders
+owner: Head of E-Commerce
+freshness_days: 1
+columns:
+  order_id: {type: integer, required: true, unique: true}
+  customer_id: {type: integer, required: true, references: customers.customer_id}
+  created_at: {type: datetime, required: true}
+  status: {type: string, required: true, allowed: [paid, refunded, cancelled]}
+  shipping_fee: {type: decimal, required: true, min: 0}
