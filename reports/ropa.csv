@@ -1,0 +1,4 @@
+processing,dataset,data_categories,data_subjects,legal_basis,retention_days,controller_contact,access,source_system
+"order fulfilment, customer service, marketing with consent",customers,"address, email, name",customers,Art. 6(1)(b) contract; Art. 6(1)(a) consent for marketing,2555,Head of E-Commerce,need-to-know roles (owner approves),Shopify
+"payroll, HR administration",hr_employees,"birth_date, health, iban, name, salary",employees,"Art. 6(1)(b),(c); Art. 9(2)(b) employment law for health data",2555,Head of HR,"named persons only, access logged, encrypted",HR / payroll
+customer service,support_tickets,"email, phone",customers,Art. 6(1)(b) contract,730,Head of Customer Service,need-to-know roles (owner approves),Zendesk

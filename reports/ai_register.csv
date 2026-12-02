@@ -1,0 +1,5 @@
+id,name,status,ai_act_class,ai_act_reason,datasets,personal_data,highest_data_class,findings,verdict
+AI-01,Churn prediction,in development,Minimal risk,"no specific AI Act obligations (AI literacy, Art. 4, still applies)","customers, orders",True,Confidential,4,Fix before go-live
+AI-02,Support ticket classifier + reply drafts (LLM),production,Limited risk,Art. 50 – transparency towards people who interact with the system,support_tickets,True,Confidential,1,Fix before go-live
+AI-03,Absence risk scoring of employees,idea,High risk,Annex III no. 4 – employment / worker management,hr_employees,True,Restricted,4,STOP – do not deploy
+AI-04,Demand forecast per product,production,Minimal risk,"no specific AI Act obligations (AI literacy, Art. 4, still applies)","orders, products",False,Internal,1,Fix before go-live

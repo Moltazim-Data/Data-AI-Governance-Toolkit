@@ -1,0 +1,11 @@
+ai_system,severity,rule,finding
+AI-01,medium,Data quality,dataset 'customers' fails its data contract – model input may be wrong
+AI-01,medium,Data quality,dataset 'orders' fails its data contract – model input may be wrong
+AI-01,medium,GDPR Art. 35 DPIA check,profiling of customers – check with the DPO whether a DPIA is required (DSB DPIA list)
+AI-01,low,Consent,use only customers with marketing opt-in for campaigns based on the model
+AI-02,medium,Data ownership,dataset 'support_tickets' has no data steward
+AI-03,medium,Data quality,dataset 'hr_employees' fails its data contract – model input may be wrong
+AI-03,high,GDPR Art. 35 DPIA,sensitive data / high-risk AI without a data protection impact assessment
+AI-03,high,GDPR Art. 9 special categories,uses health data (sick_days_2025) – needs an Art. 9(2) exception and strict access
+AI-03,high,AI Act Art. 14 human oversight,high-risk system without human oversight
+AI-04,medium,Data quality,dataset 'orders' fails its data contract – model input may be wrong

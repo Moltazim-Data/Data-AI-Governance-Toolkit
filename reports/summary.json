@@ -1,0 +1,11 @@
+{
+  "datasets": 5,
+  "columns scanned": 34,
+  "PII columns": 10,
+  "Restricted datasets": 1,
+  "contracts failed": "3/3",
+  "avg DQ score": 97.4,
+  "AI systems": 4,
+  "high findings": 3,
+  "AI systems blocked": 1
+}

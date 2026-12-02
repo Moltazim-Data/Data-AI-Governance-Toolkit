@@ -1,0 +1,6 @@
+dataset,completeness,validity,uniqueness,dq_score
+customers,98.4,84.4,100.0,94.3
+hr_employees,99.5,98.2,100.0,99.2
+orders,90.8,94.9,98.0,94.6
+products,100.0,,100.0,100.0
+support_tickets,98.0,,100.0,99.0

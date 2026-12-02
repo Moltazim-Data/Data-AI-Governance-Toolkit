@@ -1,0 +1,6 @@
+dataset,rows,columns,classification,pii_columns,owner,steward,source_system,legal_basis,retention_days,purpose,access_rule,contract
+customers,3000,7,Confidential,3,Head of E-Commerce,CRM Manager,Shopify,Art. 6(1)(b) contract; Art. 6(1)(a) consent for marketing,2555,"order fulfilment, customer service, marketing with consent",need-to-know roles (owner approves),failed
+hr_employees,85,9,Restricted,6,Head of HR,HR Administrator,HR / payroll,"Art. 6(1)(b),(c); Art. 9(2)(b) employment law for health data",2555,"payroll, HR administration","named persons only, access logged, encrypted",failed
+orders,6302,7,Internal,0,Head of E-Commerce,BI Analyst,Shopify,Art. 6(1)(b) contract; Art. 6(1)(c) legal obligation (BAO),2555,"order fulfilment, accounting, reporting",all employees,failed
+products,60,5,Internal,0,Head of Purchasing,Category Manager,ERP,not personal data,,"shop, pricing, reporting",all employees,no contract
+support_tickets,600,6,Confidential,1,Head of Customer Service,,Zendesk,Art. 6(1)(b) contract,730,customer service,need-to-know roles (owner approves),no contract
