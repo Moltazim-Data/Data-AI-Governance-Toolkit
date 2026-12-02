@@ -1,0 +1,41 @@
+# Business metadata per dataset – maintained by the data owners (the scanner adds the technical metadata).
+customers:
+  description: Customer master data from the Shopify export
+  source_system: Shopify
+  owner: Head of E-Commerce
+  steward: CRM Manager
+  purpose: [order fulfilment, customer service, marketing with consent]
+  legal_basis: "Art. 6(1)(b) contract; Art. 6(1)(a) consent for marketing"
+  retention_days: 2555          # 7 years after last order (tax law)
+orders:
+  description: Orders incl. status, channel and discount code
+  source_system: Shopify
+  owner: Head of E-Commerce
+  steward: BI Analyst
+  purpose: [order fulfilment, accounting, reporting]
+  legal_basis: "Art. 6(1)(b) contract; Art. 6(1)(c) legal obligation (BAO)"
+  retention_days: 2555
+products:
+  description: Product catalogue with prices and costs
+  source_system: ERP
+  owner: Head of Purchasing
+  steward: Category Manager
+  purpose: [shop, pricing, reporting]
+  legal_basis: "not personal data"
+  retention_days: null
+hr_employees:
+  description: Employee master data and payroll information
+  source_system: HR / payroll
+  owner: Head of HR
+  steward: HR Administrator
+  purpose: [payroll, HR administration]
+  legal_basis: "Art. 6(1)(b),(c); Art. 9(2)(b) employment law for health data"
+  retention_days: 2555
+support_tickets:
+  description: Customer service tickets with free-text messages
+  source_system: Zendesk
+  owner: Head of Customer Service
+  steward: null                 # gap on purpose – the checks should find it
+  purpose: [customer service]
+  legal_basis: "Art. 6(1)(b) contract"
+  retention_days: 730

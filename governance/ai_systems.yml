@@ -1,0 +1,42 @@
+# AI system register – every AI use case, the data it uses and its controls.
+- id: AI-01
+  name: Churn prediction
+  purpose: marketing        # predict which customers will stop buying -> retention campaign
+  datasets: [customers, orders]
+  model_type: gradient boosting (scikit-learn)
+  decision_type: supports a human     # marketing team decides
+  owner: Head of E-Commerce
+  human_oversight: true
+  dpia_done: false
+  status: in development
+- id: AI-02
+  name: Support ticket classifier + reply drafts (LLM)
+  purpose: customer service
+  datasets: [support_tickets]
+  model_type: LLM via API (EU region)
+  decision_type: supports a human     # agent checks every draft
+  owner: Head of Customer Service
+  human_oversight: true
+  dpia_done: true
+  transparency_notice: true
+  status: production
+- id: AI-03
+  name: Absence risk scoring of employees
+  purpose: HR administration
+  datasets: [hr_employees]
+  model_type: logistic regression
+  decision_type: used for staff planning decisions
+  owner: Head of HR
+  human_oversight: false
+  dpia_done: false
+  status: idea
+- id: AI-04
+  name: Demand forecast per product
+  purpose: pricing
+  datasets: [orders, products]
+  model_type: gradient boosting
+  decision_type: supports a human
+  owner: Head of Purchasing
+  human_oversight: true
+  dpia_done: false
+  status: production

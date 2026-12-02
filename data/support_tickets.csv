@@ -1,0 +1,601 @@
+ticket_id,customer_id,created_at,channel,message,category
+T0001,1684,2025-09-29T06:00:00,chat,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 9653488,delivery
+T0002,1408,2026-07-22T17:00:00,chat,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 3731718,damage
+T0003,1029,2026-04-03T14:00:00,chat,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde2590@mail.example,delivery
+T0004,814,2025-05-15T19:00:00,chat,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde1287@mail.example,damage
+T0005,2333,2025-07-26T18:00:00,phone,"Super Service, danke!",damage
+T0006,1507,2025-08-08T00:00:00,email,"Bitte Rückruf unter 0664 8821516, es geht um Bestellung 53459.",damage
+T0007,563,2026-05-27T23:00:00,email,Wann kommt die Bestellung 53039?,delivery
+T0008,1991,2025-08-07T01:00:00,chat,"Bitte Rückruf unter 0664 2095466, es geht um Bestellung 54333.",invoice
+T0009,2180,2026-05-15T08:00:00,email,Rechnung bitte an kunde2500@mail.example schicken.,gdpr
+T0010,2367,2025-05-28T09:00:00,phone,"Bitte Rückruf unter 0664 7426707, es geht um Bestellung 50199.",return
+T0011,4,2026-03-03T10:00:00,chat,Rechnung bitte an kunde123@mail.example schicken.,delivery
+T0012,794,2025-02-06T02:00:00,chat,"Meine Lieferung ist nicht angekommen, Bestellung 52619.",praise
+T0013,200,2026-04-12T06:00:00,email,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde2824@mail.example,damage
+T0014,2501,2025-09-04T09:00:00,phone,"Meine Lieferung ist nicht angekommen, Bestellung 50004.",return
+T0015,1846,2025-01-18T20:00:00,chat,"Bitte Rückruf unter 0664 6857478, es geht um Bestellung 52331.",delivery
+T0016,1230,2026-02-14T05:00:00,email,Rechnung bitte an kunde654@mail.example schicken.,gdpr
+T0017,714,2026-07-08T22:00:00,phone,"Der Artikel passt nicht, ich will ihn zurückschicken.",return
+T0018,2193,2026-04-21T17:00:00,chat,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 3630858,gdpr
+T0019,1427,2026-02-03T04:00:00,chat,Wann kommt die Bestellung 55159?,damage
+T0020,2569,2026-04-26T06:00:00,phone,"Super Service, danke!",
+T0021,754,2025-12-23T03:00:00,chat,Rechnung bitte an kunde2487@mail.example schicken.,invoice
+T0022,2616,2026-03-15T15:00:00,chat,"Der Artikel passt nicht, ich will ihn zurückschicken.",delivery
+T0023,421,2025-06-14T07:00:00,email,"Meine Lieferung ist nicht angekommen, Bestellung 54250.",praise
+T0024,1562,2025-03-29T22:00:00,email,"Bitte Rückruf unter 0664 5943552, es geht um Bestellung 50439.",return
+T0025,2311,2025-05-10T04:00:00,chat,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde2631@mail.example,praise
+T0026,1778,2025-03-15T13:00:00,chat,"Super Service, danke!",
+T0027,1255,2026-03-26T16:00:00,email,"Super Service, danke!",damage
+T0028,2604,2026-05-17T17:00:00,phone,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde2040@mail.example,return
+T0029,426,2025-09-29T05:00:00,email,"Meine Lieferung ist nicht angekommen, Bestellung 52132.",return
+T0030,2149,2026-05-10T14:00:00,chat,"Bitte Rückruf unter 0664 2467748, es geht um Bestellung 53735.",
+T0031,2140,2025-01-21T18:00:00,phone,"Super Service, danke!",praise
+T0032,1302,2025-02-19T02:00:00,chat,"Der Artikel passt nicht, ich will ihn zurückschicken.",delivery
+T0033,916,2025-04-15T08:00:00,email,Rechnung bitte an kunde827@mail.example schicken.,return
+T0034,614,2025-07-06T11:00:00,email,"Meine Lieferung ist nicht angekommen, Bestellung 54463.",return
+T0035,1274,2026-05-24T16:00:00,chat,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 8697521,damage
+T0036,2902,2025-01-05T18:00:00,chat,"Der Artikel passt nicht, ich will ihn zurückschicken.",delivery
+T0037,1653,2025-09-11T15:00:00,chat,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 3640246,delivery
+T0038,1655,2025-03-31T21:00:00,phone,"Super Service, danke!",praise
+T0039,1972,2025-08-05T05:00:00,email,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 4543008,return
+T0040,961,2026-06-19T08:00:00,chat,"Meine Lieferung ist nicht angekommen, Bestellung 50561.",delivery
+T0041,856,2025-09-20T20:00:00,phone,"Super Service, danke!",invoice
+T0042,682,2025-07-13T22:00:00,chat,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde1807@mail.example,delivery
+T0043,2064,2026-03-05T19:00:00,phone,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 2281098,delivery
+T0044,863,2026-04-22T23:00:00,phone,Rechnung bitte an kunde2069@mail.example schicken.,return
+T0045,1726,2025-01-04T02:00:00,email,"Bitte Rückruf unter 0664 8508510, es geht um Bestellung 55119.",return
+T0046,130,2025-10-24T20:00:00,chat,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde2136@mail.example,damage
+T0047,2291,2026-06-23T00:00:00,chat,"Der Artikel passt nicht, ich will ihn zurückschicken.",
+T0048,2921,2025-09-13T09:00:00,email,"Der Artikel passt nicht, ich will ihn zurückschicken.",invoice
+T0049,1256,2026-06-14T00:00:00,phone,"Der Artikel passt nicht, ich will ihn zurückschicken.",return
+T0050,379,2026-02-10T15:00:00,chat,"Super Service, danke!",
+T0051,2375,2026-02-11T18:00:00,phone,Wann kommt die Bestellung 55686?,praise
+T0052,2746,2025-10-25T14:00:00,chat,"Der Artikel passt nicht, ich will ihn zurückschicken.",delivery
+T0053,98,2025-01-04T06:00:00,phone,"Bitte Rückruf unter 0664 8490803, es geht um Bestellung 50066.",return
+T0054,2550,2026-02-24T15:00:00,phone,"Der Artikel passt nicht, ich will ihn zurückschicken.",damage
+T0055,1519,2025-06-07T06:00:00,chat,"Super Service, danke!",damage
+T0056,2329,2025-04-27T00:00:00,phone,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 1819844,damage
+T0057,1626,2026-01-23T20:00:00,email,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde725@mail.example,delivery
+T0058,2397,2026-08-16T03:00:00,phone,Rechnung bitte an kunde439@mail.example schicken.,
+T0059,505,2025-06-02T18:00:00,phone,"Bitte Rückruf unter 0664 5341997, es geht um Bestellung 53472.",damage
+T0060,2461,2025-10-28T17:00:00,phone,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde741@mail.example,gdpr
+T0061,1308,2025-06-29T16:00:00,phone,"Bitte Rückruf unter 0664 2777977, es geht um Bestellung 51421.",praise
+T0062,2689,2025-02-13T07:00:00,phone,"Meine Lieferung ist nicht angekommen, Bestellung 53788.",
+T0063,570,2026-08-22T20:00:00,phone,Rechnung bitte an kunde552@mail.example schicken.,return
+T0064,947,2025-04-14T12:00:00,chat,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 5257110,delivery
+T0065,2371,2026-03-22T13:00:00,chat,"Bitte Rückruf unter 0664 9703529, es geht um Bestellung 50243.",delivery
+T0066,1796,2026-01-23T14:00:00,phone,"Meine Lieferung ist nicht angekommen, Bestellung 51543.",
+T0067,1032,2026-01-04T06:00:00,email,"Der Artikel passt nicht, ich will ihn zurückschicken.",return
+T0068,994,2026-04-19T14:00:00,chat,Rechnung bitte an kunde719@mail.example schicken.,delivery
+T0069,670,2026-06-22T14:00:00,email,"Meine Lieferung ist nicht angekommen, Bestellung 50540.",delivery
+T0070,1325,2026-02-03T20:00:00,phone,Wann kommt die Bestellung 52743?,
+T0071,2839,2026-01-26T09:00:00,email,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 8496904,return
+T0072,2835,2026-02-13T08:00:00,phone,Wann kommt die Bestellung 54391?,delivery
+T0073,2413,2025-11-23T12:00:00,chat,Wann kommt die Bestellung 54534?,return
+T0074,191,2026-09-11T02:00:00,chat,"Bitte Rückruf unter 0664 9097072, es geht um Bestellung 52328.",delivery
+T0075,338,2025-12-27T15:00:00,email,Rechnung bitte an kunde2933@mail.example schicken.,delivery
+T0076,1469,2026-08-09T02:00:00,email,Wann kommt die Bestellung 52568?,
+T0077,2388,2026-05-14T12:00:00,phone,"Super Service, danke!",damage
+T0078,2733,2026-08-24T19:00:00,email,"Der Artikel passt nicht, ich will ihn zurückschicken.",gdpr
+T0079,1013,2026-09-07T01:00:00,chat,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde157@mail.example,praise
+T0080,2237,2026-04-12T15:00:00,email,"Bitte Rückruf unter 0664 8989867, es geht um Bestellung 51397.",delivery
+T0081,2228,2025-02-09T05:00:00,email,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 4563520,praise
+T0082,1122,2026-07-29T02:00:00,chat,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 6098332,delivery
+T0083,2134,2025-08-27T21:00:00,email,"Super Service, danke!",damage
+T0084,1444,2025-05-04T15:00:00,phone,Rechnung bitte an kunde2382@mail.example schicken.,
+T0085,967,2025-12-26T05:00:00,email,"Meine Lieferung ist nicht angekommen, Bestellung 53628.",delivery
+T0086,528,2025-06-06T01:00:00,phone,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 5310243,return
+T0087,885,2025-06-30T11:00:00,email,"Der Artikel passt nicht, ich will ihn zurückschicken.",gdpr
+T0088,1863,2025-03-15T11:00:00,email,Wann kommt die Bestellung 53388?,delivery
+T0089,243,2025-10-31T09:00:00,chat,"Meine Lieferung ist nicht angekommen, Bestellung 51269.",
+T0090,697,2025-07-12T14:00:00,email,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde1850@mail.example,delivery
+T0091,798,2025-09-20T11:00:00,email,"Meine Lieferung ist nicht angekommen, Bestellung 51090.",delivery
+T0092,1948,2025-01-18T12:00:00,email,"Super Service, danke!",delivery
+T0093,2905,2025-08-03T01:00:00,phone,Rechnung bitte an kunde965@mail.example schicken.,praise
+T0094,127,2026-03-20T01:00:00,email,Rechnung bitte an kunde1958@mail.example schicken.,damage
+T0095,1393,2025-05-22T20:00:00,phone,Wann kommt die Bestellung 52374?,praise
+T0096,584,2025-10-17T12:00:00,chat,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 1121402,damage
+T0097,2689,2025-04-28T19:00:00,chat,"Der Artikel passt nicht, ich will ihn zurückschicken.",
+T0098,395,2026-07-27T20:00:00,chat,Wann kommt die Bestellung 53405?,damage
+T0099,347,2025-01-17T06:00:00,chat,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 1496717,return
+T0100,1705,2026-04-25T17:00:00,phone,Wann kommt die Bestellung 55380?,praise
+T0101,1489,2025-03-06T05:00:00,chat,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde2035@mail.example,damage
+T0102,968,2025-01-06T01:00:00,phone,"Bitte Rückruf unter 0664 2451038, es geht um Bestellung 54975.",return
+T0103,373,2026-03-06T11:00:00,email,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 6628901,return
+T0104,1955,2026-01-08T11:00:00,phone,"Der Artikel passt nicht, ich will ihn zurückschicken.",invoice
+T0105,989,2026-03-24T15:00:00,phone,"Bitte Rückruf unter 0664 5656688, es geht um Bestellung 54672.",return
+T0106,1746,2026-07-20T18:00:00,chat,"Der Artikel passt nicht, ich will ihn zurückschicken.",return
+T0107,1121,2026-06-02T15:00:00,email,"Der Artikel passt nicht, ich will ihn zurückschicken.",return
+T0108,2704,2025-03-08T03:00:00,chat,"Bitte Rückruf unter 0664 8619235, es geht um Bestellung 51214.",
+T0109,232,2025-09-14T22:00:00,email,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 7260615,praise
+T0110,1512,2025-05-04T22:00:00,chat,Rechnung bitte an kunde2402@mail.example schicken.,damage
+T0111,1199,2026-07-29T08:00:00,email,"Bitte Rückruf unter 0664 8180408, es geht um Bestellung 52617.",damage
+T0112,2577,2026-02-14T15:00:00,phone,Wann kommt die Bestellung 55117?,damage
+T0113,1825,2025-09-02T23:00:00,chat,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde2389@mail.example,return
+T0114,329,2026-05-30T16:00:00,phone,"Bitte Rückruf unter 0664 3893534, es geht um Bestellung 53059.",delivery
+T0115,2124,2026-02-19T20:00:00,email,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde1012@mail.example,damage
+T0116,1507,2026-01-20T21:00:00,phone,"Meine Lieferung ist nicht angekommen, Bestellung 53784.",damage
+T0117,1964,2025-08-01T11:00:00,chat,Rechnung bitte an kunde2295@mail.example schicken.,delivery
+T0118,2117,2025-12-14T21:00:00,chat,Wann kommt die Bestellung 50312?,damage
+T0119,849,2025-04-07T02:00:00,chat,Wann kommt die Bestellung 55990?,
+T0120,287,2026-05-30T12:00:00,chat,"Super Service, danke!",damage
+T0121,1396,2025-10-24T17:00:00,email,"Der Artikel passt nicht, ich will ihn zurückschicken.",return
+T0122,316,2025-12-08T01:00:00,chat,"Super Service, danke!",return
+T0123,1358,2025-09-18T11:00:00,chat,"Meine Lieferung ist nicht angekommen, Bestellung 54235.",return
+T0124,1499,2025-05-20T14:00:00,chat,Wann kommt die Bestellung 51662?,delivery
+T0125,587,2025-11-09T20:00:00,phone,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde2194@mail.example,
+T0126,1523,2025-09-16T01:00:00,phone,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde2293@mail.example,delivery
+T0127,659,2026-08-09T20:00:00,phone,Rechnung bitte an kunde2563@mail.example schicken.,
+T0128,1597,2025-03-10T13:00:00,phone,Wann kommt die Bestellung 55830?,return
+T0129,3,2026-07-10T13:00:00,chat,"Bitte Rückruf unter 0664 8399256, es geht um Bestellung 51908.",delivery
+T0130,1280,2025-03-24T12:00:00,phone,Wann kommt die Bestellung 50466?,praise
+T0131,177,2026-05-29T22:00:00,chat,"Super Service, danke!",invoice
+T0132,53,2025-12-01T12:00:00,chat,Wann kommt die Bestellung 51225?,invoice
+T0133,1057,2026-07-23T00:00:00,phone,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 7352520,
+T0134,302,2025-12-28T09:00:00,email,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 3786908,delivery
+T0135,732,2026-01-29T00:00:00,email,Rechnung bitte an kunde401@mail.example schicken.,invoice
+T0136,911,2025-05-01T02:00:00,email,"Super Service, danke!",delivery
+T0137,1406,2025-07-26T03:00:00,chat,"Der Artikel passt nicht, ich will ihn zurückschicken.",return
+T0138,1930,2026-03-01T18:00:00,chat,Wann kommt die Bestellung 51050?,gdpr
+T0139,488,2026-02-19T15:00:00,email,"Super Service, danke!",praise
+T0140,1859,2025-08-18T02:00:00,phone,"Meine Lieferung ist nicht angekommen, Bestellung 50491.",return
+T0141,1214,2025-11-20T16:00:00,phone,"Der Artikel passt nicht, ich will ihn zurückschicken.",return
+T0142,755,2026-04-07T03:00:00,phone,Wann kommt die Bestellung 51033?,
+T0143,2063,2026-01-11T16:00:00,phone,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 9909792,invoice
+T0144,2322,2025-12-18T08:00:00,chat,"Bitte Rückruf unter 0664 5125842, es geht um Bestellung 54601.",delivery
+T0145,181,2025-05-11T07:00:00,email,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 8364398,damage
+T0146,61,2026-05-30T10:00:00,phone,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 8911294,damage
+T0147,143,2025-08-21T04:00:00,phone,"Meine Lieferung ist nicht angekommen, Bestellung 55627.",damage
+T0148,76,2025-02-11T03:00:00,email,Wann kommt die Bestellung 55069?,damage
+T0149,2163,2025-04-29T21:00:00,chat,"Meine Lieferung ist nicht angekommen, Bestellung 50537.",invoice
+T0150,1099,2025-07-18T07:00:00,chat,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde27@mail.example,delivery
+T0151,1521,2026-02-06T07:00:00,phone,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde1309@mail.example,invoice
+T0152,2948,2026-02-07T17:00:00,chat,"Bitte Rückruf unter 0664 8522952, es geht um Bestellung 54028.",
+T0153,1032,2025-11-04T16:00:00,chat,"Super Service, danke!",delivery
+T0154,2195,2026-07-16T20:00:00,chat,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 6931738,
+T0155,497,2026-01-07T09:00:00,phone,"Meine Lieferung ist nicht angekommen, Bestellung 53387.",
+T0156,2458,2026-07-09T08:00:00,chat,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde1308@mail.example,
+T0157,1712,2025-02-04T23:00:00,phone,"Meine Lieferung ist nicht angekommen, Bestellung 52689.",return
+T0158,2626,2026-06-08T17:00:00,phone,"Meine Lieferung ist nicht angekommen, Bestellung 55286.",delivery
+T0159,2603,2026-09-08T23:00:00,chat,"Meine Lieferung ist nicht angekommen, Bestellung 51296.",delivery
+T0160,2158,2026-05-25T18:00:00,phone,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 9989964,delivery
+T0161,2169,2025-02-06T15:00:00,email,"Der Artikel passt nicht, ich will ihn zurückschicken.",praise
+T0162,2781,2025-04-08T10:00:00,phone,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 2594285,invoice
+T0163,649,2025-06-25T08:00:00,email,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde2414@mail.example,delivery
+T0164,1963,2026-07-22T22:00:00,phone,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 6147749,invoice
+T0165,2856,2026-06-03T23:00:00,chat,"Meine Lieferung ist nicht angekommen, Bestellung 51342.",invoice
+T0166,2452,2025-12-09T16:00:00,email,Wann kommt die Bestellung 55329?,praise
+T0167,1567,2025-08-25T07:00:00,phone,"Der Artikel passt nicht, ich will ihn zurückschicken.",damage
+T0168,758,2025-06-21T13:00:00,phone,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde1793@mail.example,praise
+T0169,524,2025-08-31T15:00:00,chat,"Super Service, danke!",return
+T0170,2461,2026-01-25T11:00:00,chat,"Bitte Rückruf unter 0664 7687654, es geht um Bestellung 54046.",praise
+T0171,2513,2026-03-30T00:00:00,chat,"Der Artikel passt nicht, ich will ihn zurückschicken.",damage
+T0172,2273,2025-04-30T20:00:00,chat,Wann kommt die Bestellung 51780?,damage
+T0173,1289,2026-06-02T07:00:00,chat,"Der Artikel passt nicht, ich will ihn zurückschicken.",gdpr
+T0174,2971,2026-08-09T08:00:00,phone,Rechnung bitte an kunde2933@mail.example schicken.,praise
+T0175,1473,2026-08-22T11:00:00,email,Rechnung bitte an kunde2788@mail.example schicken.,return
+T0176,1317,2025-03-28T02:00:00,email,"Meine Lieferung ist nicht angekommen, Bestellung 53871.",invoice
+T0177,2271,2025-01-25T18:00:00,email,Rechnung bitte an kunde2201@mail.example schicken.,
+T0178,1714,2025-12-12T12:00:00,chat,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde438@mail.example,delivery
+T0179,1003,2026-05-03T15:00:00,chat,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde950@mail.example,
+T0180,529,2025-12-23T09:00:00,chat,"Bitte Rückruf unter 0664 1813764, es geht um Bestellung 52070.",delivery
+T0181,2279,2026-04-22T16:00:00,phone,"Der Artikel passt nicht, ich will ihn zurückschicken.",invoice
+T0182,994,2026-05-17T08:00:00,phone,"Meine Lieferung ist nicht angekommen, Bestellung 52470.",delivery
+T0183,1587,2026-03-18T11:00:00,chat,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde355@mail.example,damage
+T0184,2373,2026-03-22T01:00:00,email,Wann kommt die Bestellung 50686?,invoice
+T0185,2364,2025-10-28T15:00:00,chat,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde2017@mail.example,return
+T0186,2338,2026-08-26T04:00:00,phone,"Der Artikel passt nicht, ich will ihn zurückschicken.",delivery
+T0187,576,2025-12-08T21:00:00,email,"Der Artikel passt nicht, ich will ihn zurückschicken.",delivery
+T0188,2411,2025-12-23T06:00:00,phone,Rechnung bitte an kunde218@mail.example schicken.,delivery
+T0189,1491,2025-07-28T06:00:00,email,Rechnung bitte an kunde882@mail.example schicken.,damage
+T0190,1304,2026-07-19T19:00:00,phone,Rechnung bitte an kunde2271@mail.example schicken.,damage
+T0191,1132,2026-08-30T06:00:00,phone,"Meine Lieferung ist nicht angekommen, Bestellung 54185.",damage
+T0192,2664,2025-03-13T15:00:00,chat,"Super Service, danke!",delivery
+T0193,1172,2026-07-27T19:00:00,phone,"Meine Lieferung ist nicht angekommen, Bestellung 53939.",invoice
+T0194,826,2025-06-28T01:00:00,chat,"Bitte Rückruf unter 0664 9560956, es geht um Bestellung 53206.",delivery
+T0195,1775,2026-07-14T16:00:00,email,"Meine Lieferung ist nicht angekommen, Bestellung 53822.",delivery
+T0196,1175,2025-01-27T13:00:00,chat,Rechnung bitte an kunde955@mail.example schicken.,invoice
+T0197,1991,2026-08-03T16:00:00,phone,"Meine Lieferung ist nicht angekommen, Bestellung 55089.",invoice
+T0198,1455,2025-07-05T07:00:00,email,"Der Artikel passt nicht, ich will ihn zurückschicken.",return
+T0199,404,2025-10-22T10:00:00,chat,"Super Service, danke!",return
+T0200,1179,2026-05-21T01:00:00,chat,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 6300023,damage
+T0201,2964,2025-08-26T03:00:00,chat,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde572@mail.example,delivery
+T0202,1355,2026-08-30T03:00:00,email,"Super Service, danke!",damage
+T0203,283,2025-04-04T07:00:00,chat,Wann kommt die Bestellung 55731?,invoice
+T0204,1229,2025-06-18T14:00:00,email,"Bitte Rückruf unter 0664 4198201, es geht um Bestellung 50071.",return
+T0205,2416,2025-12-11T16:00:00,chat,Rechnung bitte an kunde1820@mail.example schicken.,
+T0206,1370,2026-04-23T22:00:00,phone,"Meine Lieferung ist nicht angekommen, Bestellung 50615.",delivery
+T0207,2254,2026-02-24T16:00:00,email,"Meine Lieferung ist nicht angekommen, Bestellung 55057.",delivery
+T0208,2180,2025-07-22T19:00:00,phone,"Bitte Rückruf unter 0664 4289505, es geht um Bestellung 55371.",delivery
+T0209,261,2025-02-09T11:00:00,email,"Der Artikel passt nicht, ich will ihn zurückschicken.",return
+T0210,2270,2025-10-11T01:00:00,email,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde1058@mail.example,invoice
+T0211,1345,2025-12-22T22:00:00,chat,"Meine Lieferung ist nicht angekommen, Bestellung 50226.",invoice
+T0212,2318,2025-01-19T17:00:00,chat,"Der Artikel passt nicht, ich will ihn zurückschicken.",return
+T0213,1313,2025-08-12T06:00:00,phone,Rechnung bitte an kunde2220@mail.example schicken.,invoice
+T0214,2101,2026-03-04T00:00:00,email,"Der Artikel passt nicht, ich will ihn zurückschicken.",delivery
+T0215,284,2025-11-19T21:00:00,chat,"Meine Lieferung ist nicht angekommen, Bestellung 53437.",damage
+T0216,2746,2025-12-11T03:00:00,email,Wann kommt die Bestellung 50105?,invoice
+T0217,684,2026-03-15T01:00:00,phone,"Meine Lieferung ist nicht angekommen, Bestellung 54445.",damage
+T0218,1964,2025-04-07T12:00:00,phone,Rechnung bitte an kunde456@mail.example schicken.,delivery
+T0219,1153,2025-07-25T01:00:00,phone,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 4184586,return
+T0220,770,2026-07-19T11:00:00,email,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde1527@mail.example,delivery
+T0221,299,2025-07-28T14:00:00,chat,"Bitte Rückruf unter 0664 7360031, es geht um Bestellung 51559.",return
+T0222,153,2025-08-07T05:00:00,chat,"Der Artikel passt nicht, ich will ihn zurückschicken.",delivery
+T0223,441,2025-01-24T08:00:00,phone,Rechnung bitte an kunde1472@mail.example schicken.,delivery
+T0224,33,2026-02-14T11:00:00,phone,"Meine Lieferung ist nicht angekommen, Bestellung 53734.",delivery
+T0225,410,2025-06-16T00:00:00,phone,"Der Artikel passt nicht, ich will ihn zurückschicken.",gdpr
+T0226,1496,2025-08-23T04:00:00,phone,Rechnung bitte an kunde2056@mail.example schicken.,delivery
+T0227,2378,2026-03-02T20:00:00,email,"Der Artikel passt nicht, ich will ihn zurückschicken.",delivery
+T0228,307,2026-01-22T07:00:00,phone,"Super Service, danke!",
+T0229,908,2025-04-27T07:00:00,chat,"Bitte Rückruf unter 0664 8170305, es geht um Bestellung 54613.",damage
+T0230,232,2026-08-03T09:00:00,chat,Rechnung bitte an kunde1946@mail.example schicken.,invoice
+T0231,2540,2025-07-08T14:00:00,phone,"Der Artikel passt nicht, ich will ihn zurückschicken.",invoice
+T0232,557,2026-05-22T19:00:00,email,Wann kommt die Bestellung 52489?,delivery
+T0233,1306,2026-02-20T23:00:00,chat,Wann kommt die Bestellung 52130?,damage
+T0234,345,2025-10-14T12:00:00,phone,"Super Service, danke!",delivery
+T0235,1445,2025-12-27T19:00:00,chat,"Super Service, danke!",return
+T0236,728,2025-04-01T02:00:00,chat,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde2651@mail.example,gdpr
+T0237,17,2025-01-27T15:00:00,chat,Rechnung bitte an kunde1186@mail.example schicken.,invoice
+T0238,279,2026-03-30T22:00:00,chat,"Super Service, danke!",delivery
+T0239,2039,2025-04-02T15:00:00,email,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde1597@mail.example,delivery
+T0240,504,2025-05-09T01:00:00,phone,"Der Artikel passt nicht, ich will ihn zurückschicken.",delivery
+T0241,244,2026-09-12T01:00:00,email,"Der Artikel passt nicht, ich will ihn zurückschicken.",delivery
+T0242,2828,2025-10-20T20:00:00,chat,"Der Artikel passt nicht, ich will ihn zurückschicken.",return
+T0243,186,2025-10-20T20:00:00,chat,Wann kommt die Bestellung 52770?,praise
+T0244,199,2026-09-12T23:00:00,phone,"Bitte Rückruf unter 0664 9247998, es geht um Bestellung 52426.",delivery
+T0245,320,2025-05-17T04:00:00,phone,Rechnung bitte an kunde2102@mail.example schicken.,damage
+T0246,2947,2025-01-27T07:00:00,chat,"Meine Lieferung ist nicht angekommen, Bestellung 54113.",praise
+T0247,2241,2025-11-26T04:00:00,chat,"Der Artikel passt nicht, ich will ihn zurückschicken.",return
+T0248,2298,2025-06-23T13:00:00,phone,"Der Artikel passt nicht, ich will ihn zurückschicken.",return
+T0249,2447,2025-12-10T14:00:00,email,"Bitte Rückruf unter 0664 5490340, es geht um Bestellung 54849.",delivery
+T0250,930,2026-06-10T09:00:00,chat,Wann kommt die Bestellung 53332?,return
+T0251,1479,2026-07-12T04:00:00,chat,"Bitte Rückruf unter 0664 9943212, es geht um Bestellung 52301.",
+T0252,556,2026-08-22T17:00:00,chat,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde2687@mail.example,
+T0253,1907,2025-09-02T03:00:00,email,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 6420384,delivery
+T0254,1301,2026-05-21T19:00:00,phone,"Bitte Rückruf unter 0664 3870526, es geht um Bestellung 51647.",delivery
+T0255,473,2025-10-24T06:00:00,phone,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde57@mail.example,praise
+T0256,1800,2025-11-27T14:00:00,email,Rechnung bitte an kunde475@mail.example schicken.,
+T0257,2631,2025-10-17T04:00:00,chat,"Super Service, danke!",praise
+T0258,1050,2025-11-08T16:00:00,email,"Der Artikel passt nicht, ich will ihn zurückschicken.",praise
+T0259,2377,2025-10-14T00:00:00,chat,"Meine Lieferung ist nicht angekommen, Bestellung 52801.",praise
+T0260,2117,2025-04-21T04:00:00,chat,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 3652241,invoice
+T0261,229,2026-05-22T17:00:00,chat,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde1816@mail.example,praise
+T0262,1685,2025-02-10T08:00:00,chat,"Der Artikel passt nicht, ich will ihn zurückschicken.",return
+T0263,1132,2025-02-16T22:00:00,chat,Rechnung bitte an kunde1655@mail.example schicken.,damage
+T0264,2747,2025-09-11T08:00:00,chat,Wann kommt die Bestellung 54680?,invoice
+T0265,2549,2025-04-29T16:00:00,email,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde988@mail.example,delivery
+T0266,2282,2026-07-30T10:00:00,chat,"Bitte Rückruf unter 0664 4123754, es geht um Bestellung 50619.",delivery
+T0267,362,2025-10-01T15:00:00,chat,Rechnung bitte an kunde1848@mail.example schicken.,gdpr
+T0268,2230,2025-11-25T08:00:00,phone,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 9670150,
+T0269,2445,2026-08-10T11:00:00,chat,Rechnung bitte an kunde404@mail.example schicken.,return
+T0270,1594,2026-09-04T01:00:00,phone,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 3437342,damage
+T0271,1643,2026-09-17T18:00:00,email,"Super Service, danke!",return
+T0272,780,2026-06-28T23:00:00,chat,Rechnung bitte an kunde2637@mail.example schicken.,
+T0273,2122,2025-12-11T21:00:00,chat,"Bitte Rückruf unter 0664 9143500, es geht um Bestellung 55776.",return
+T0274,2273,2025-02-08T04:00:00,email,Rechnung bitte an kunde1359@mail.example schicken.,invoice
+T0275,1342,2026-08-01T07:00:00,email,"Bitte Rückruf unter 0664 7217951, es geht um Bestellung 54196.",praise
+T0276,1557,2025-10-21T07:00:00,phone,"Super Service, danke!",return
+T0277,126,2026-05-26T02:00:00,email,"Der Artikel passt nicht, ich will ihn zurückschicken.",delivery
+T0278,1395,2025-01-28T01:00:00,phone,Wann kommt die Bestellung 50107?,damage
+T0279,1054,2025-03-30T18:00:00,phone,"Super Service, danke!",
+T0280,1616,2026-05-23T13:00:00,chat,"Super Service, danke!",damage
+T0281,2781,2026-04-18T14:00:00,email,Wann kommt die Bestellung 50499?,
+T0282,309,2026-07-17T08:00:00,phone,Rechnung bitte an kunde142@mail.example schicken.,damage
+T0283,17,2026-09-17T14:00:00,chat,"Meine Lieferung ist nicht angekommen, Bestellung 50319.",gdpr
+T0284,531,2025-05-12T16:00:00,phone,"Bitte Rückruf unter 0664 3128059, es geht um Bestellung 54241.",invoice
+T0285,1874,2026-03-22T15:00:00,email,"Super Service, danke!",praise
+T0286,2644,2026-03-25T14:00:00,email,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 1802374,delivery
+T0287,2623,2026-01-05T07:00:00,phone,Wann kommt die Bestellung 55649?,delivery
+T0288,351,2025-11-09T23:00:00,chat,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 7689359,return
+T0289,1675,2025-10-18T10:00:00,chat,"Bitte Rückruf unter 0664 8383749, es geht um Bestellung 55252.",return
+T0290,8,2026-04-16T07:00:00,chat,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 1780602,damage
+T0291,832,2025-12-25T10:00:00,chat,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 7393080,damage
+T0292,654,2026-09-02T18:00:00,phone,Rechnung bitte an kunde1074@mail.example schicken.,delivery
+T0293,872,2025-11-03T04:00:00,phone,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde1536@mail.example,damage
+T0294,339,2026-02-23T16:00:00,email,Rechnung bitte an kunde36@mail.example schicken.,
+T0295,1647,2026-04-01T20:00:00,email,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 9282149,invoice
+T0296,2858,2025-04-24T12:00:00,email,"Super Service, danke!",return
+T0297,260,2026-08-18T07:00:00,email,"Meine Lieferung ist nicht angekommen, Bestellung 53340.",
+T0298,1762,2025-03-23T21:00:00,phone,Rechnung bitte an kunde1421@mail.example schicken.,delivery
+T0299,2109,2025-06-16T21:00:00,phone,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 8865822,invoice
+T0300,808,2025-09-20T20:00:00,phone,"Meine Lieferung ist nicht angekommen, Bestellung 51693.",praise
+T0301,103,2026-02-24T06:00:00,phone,Rechnung bitte an kunde2858@mail.example schicken.,delivery
+T0302,481,2026-07-23T19:00:00,chat,"Bitte Rückruf unter 0664 6243577, es geht um Bestellung 52624.",return
+T0303,22,2025-03-04T02:00:00,email,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 3218277,praise
+T0304,1812,2025-01-22T02:00:00,phone,"Meine Lieferung ist nicht angekommen, Bestellung 54073.",praise
+T0305,2317,2026-01-17T22:00:00,chat,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 5758306,invoice
+T0306,978,2026-07-01T18:00:00,chat,"Bitte Rückruf unter 0664 6001064, es geht um Bestellung 52348.",praise
+T0307,1084,2025-09-06T11:00:00,chat,"Bitte Rückruf unter 0664 6952916, es geht um Bestellung 52931.",return
+T0308,2408,2026-08-23T09:00:00,email,"Der Artikel passt nicht, ich will ihn zurückschicken.",praise
+T0309,2188,2026-04-02T12:00:00,phone,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 6469035,delivery
+T0310,1713,2026-05-24T01:00:00,email,"Bitte Rückruf unter 0664 8388412, es geht um Bestellung 53551.",delivery
+T0311,2735,2025-04-03T12:00:00,email,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 1148502,gdpr
+T0312,545,2025-10-22T09:00:00,phone,Wann kommt die Bestellung 54936?,return
+T0313,954,2025-11-19T08:00:00,phone,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 6670090,damage
+T0314,1259,2026-08-18T21:00:00,phone,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 5430585,invoice
+T0315,942,2025-06-03T13:00:00,chat,"Bitte Rückruf unter 0664 6740888, es geht um Bestellung 53215.",damage
+T0316,1908,2026-03-14T12:00:00,chat,"Bitte Rückruf unter 0664 7236392, es geht um Bestellung 52932.",delivery
+T0317,2713,2026-02-20T06:00:00,chat,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde1414@mail.example,delivery
+T0318,2412,2026-08-09T08:00:00,chat,"Super Service, danke!",return
+T0319,2285,2025-08-21T19:00:00,chat,"Meine Lieferung ist nicht angekommen, Bestellung 55339.",delivery
+T0320,958,2026-05-26T04:00:00,phone,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 7478520,delivery
+T0321,2967,2026-01-07T04:00:00,phone,"Bitte Rückruf unter 0664 7843602, es geht um Bestellung 50438.",delivery
+T0322,1887,2026-02-23T11:00:00,phone,"Meine Lieferung ist nicht angekommen, Bestellung 50702.",
+T0323,2698,2025-07-26T00:00:00,chat,Rechnung bitte an kunde2428@mail.example schicken.,delivery
+T0324,2110,2026-02-10T08:00:00,email,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde1291@mail.example,gdpr
+T0325,938,2025-05-08T17:00:00,email,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 4897384,damage
+T0326,2202,2025-11-23T20:00:00,email,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 6720876,invoice
+T0327,1898,2025-01-13T15:00:00,chat,"Meine Lieferung ist nicht angekommen, Bestellung 55465.",invoice
+T0328,213,2025-11-07T18:00:00,phone,Wann kommt die Bestellung 50278?,return
+T0329,2365,2026-05-10T15:00:00,chat,Wann kommt die Bestellung 52317?,
+T0330,766,2026-08-08T16:00:00,email,"Meine Lieferung ist nicht angekommen, Bestellung 51060.",delivery
+T0331,2084,2025-01-29T14:00:00,email,"Bitte Rückruf unter 0664 5708105, es geht um Bestellung 54063.",damage
+T0332,796,2026-08-09T05:00:00,phone,"Der Artikel passt nicht, ich will ihn zurückschicken.",damage
+T0333,2828,2026-04-29T21:00:00,phone,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 1720358,return
+T0334,2065,2025-08-19T06:00:00,email,"Super Service, danke!",damage
+T0335,1121,2025-12-28T09:00:00,chat,Rechnung bitte an kunde2380@mail.example schicken.,
+T0336,1023,2025-09-24T17:00:00,email,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde834@mail.example,damage
+T0337,2628,2025-04-07T17:00:00,email,Rechnung bitte an kunde2545@mail.example schicken.,return
+T0338,377,2025-03-05T23:00:00,email,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 3437905,praise
+T0339,2261,2025-06-30T16:00:00,chat,"Meine Lieferung ist nicht angekommen, Bestellung 53389.",delivery
+T0340,110,2026-01-09T06:00:00,phone,"Meine Lieferung ist nicht angekommen, Bestellung 52669.",delivery
+T0341,2654,2025-08-01T19:00:00,phone,Wann kommt die Bestellung 53042?,invoice
+T0342,2519,2026-07-22T17:00:00,email,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 9379726,
+T0343,450,2026-08-28T20:00:00,phone,Rechnung bitte an kunde2045@mail.example schicken.,delivery
+T0344,1863,2025-02-04T22:00:00,phone,"Der Artikel passt nicht, ich will ihn zurückschicken.",return
+T0345,1953,2025-04-28T08:00:00,chat,"Der Artikel passt nicht, ich will ihn zurückschicken.",invoice
+T0346,2288,2026-06-07T16:00:00,email,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 5978059,damage
+T0347,147,2026-06-11T01:00:00,phone,Rechnung bitte an kunde2399@mail.example schicken.,delivery
+T0348,1319,2026-04-19T09:00:00,email,"Meine Lieferung ist nicht angekommen, Bestellung 52819.",delivery
+T0349,1118,2025-08-21T17:00:00,chat,"Der Artikel passt nicht, ich will ihn zurückschicken.",praise
+T0350,2678,2026-08-06T03:00:00,chat,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 3380069,return
+T0351,2011,2025-09-23T20:00:00,phone,Wann kommt die Bestellung 50348?,delivery
+T0352,706,2026-08-25T15:00:00,phone,Wann kommt die Bestellung 53292?,return
+T0353,2300,2026-02-16T01:00:00,phone,"Bitte Rückruf unter 0664 4571246, es geht um Bestellung 51484.",delivery
+T0354,55,2025-02-21T08:00:00,chat,"Der Artikel passt nicht, ich will ihn zurückschicken.",damage
+T0355,544,2025-01-22T15:00:00,chat,"Der Artikel passt nicht, ich will ihn zurückschicken.",return
+T0356,2866,2025-03-29T01:00:00,phone,Wann kommt die Bestellung 51759?,return
+T0357,818,2026-05-13T02:00:00,chat,"Der Artikel passt nicht, ich will ihn zurückschicken.",return
+T0358,965,2026-04-06T12:00:00,phone,"Super Service, danke!",damage
+T0359,1269,2025-08-03T06:00:00,phone,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 8287845,praise
+T0360,2918,2025-07-23T17:00:00,email,Rechnung bitte an kunde2108@mail.example schicken.,delivery
+T0361,1019,2026-06-04T13:00:00,chat,"Der Artikel passt nicht, ich will ihn zurückschicken.",delivery
+T0362,1154,2025-04-16T06:00:00,email,Wann kommt die Bestellung 52167?,invoice
+T0363,896,2025-11-22T23:00:00,chat,Rechnung bitte an kunde2554@mail.example schicken.,delivery
+T0364,2205,2026-06-29T02:00:00,phone,"Meine Lieferung ist nicht angekommen, Bestellung 50243.",
+T0365,2406,2025-12-14T23:00:00,email,Wann kommt die Bestellung 52812?,gdpr
+T0366,2071,2025-01-07T18:00:00,chat,"Meine Lieferung ist nicht angekommen, Bestellung 54752.",delivery
+T0367,2441,2025-04-08T22:00:00,email,Wann kommt die Bestellung 52477?,praise
+T0368,1772,2025-02-06T15:00:00,email,Rechnung bitte an kunde1349@mail.example schicken.,return
+T0369,1471,2026-03-20T00:00:00,chat,Rechnung bitte an kunde767@mail.example schicken.,invoice
+T0370,737,2026-02-17T07:00:00,email,"Bitte Rückruf unter 0664 7827382, es geht um Bestellung 52209.",
+T0371,1122,2026-04-13T00:00:00,chat,"Der Artikel passt nicht, ich will ihn zurückschicken.",gdpr
+T0372,1021,2026-01-22T08:00:00,chat,"Der Artikel passt nicht, ich will ihn zurückschicken.",delivery
+T0373,1782,2025-08-13T03:00:00,chat,"Meine Lieferung ist nicht angekommen, Bestellung 53535.",delivery
+T0374,696,2026-06-17T12:00:00,phone,Rechnung bitte an kunde1830@mail.example schicken.,delivery
+T0375,2638,2026-08-11T17:00:00,phone,Wann kommt die Bestellung 55212?,delivery
+T0376,1476,2025-05-18T21:00:00,email,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 4420342,damage
+T0377,882,2026-07-25T20:00:00,email,Wann kommt die Bestellung 52337?,invoice
+T0378,2665,2026-05-09T11:00:00,email,"Der Artikel passt nicht, ich will ihn zurückschicken.",return
+T0379,1420,2025-07-15T05:00:00,chat,Wann kommt die Bestellung 51531?,praise
+T0380,2110,2025-03-15T21:00:00,chat,"Der Artikel passt nicht, ich will ihn zurückschicken.",gdpr
+T0381,2879,2026-01-25T08:00:00,chat,"Meine Lieferung ist nicht angekommen, Bestellung 50773.",return
+T0382,2278,2025-06-02T03:00:00,phone,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde325@mail.example,damage
+T0383,1676,2026-07-30T23:00:00,email,"Super Service, danke!",damage
+T0384,1429,2025-04-20T03:00:00,chat,"Der Artikel passt nicht, ich will ihn zurückschicken.",invoice
+T0385,2957,2026-07-02T12:00:00,phone,"Super Service, danke!",delivery
+T0386,549,2025-11-15T06:00:00,chat,"Super Service, danke!",praise
+T0387,443,2026-07-31T15:00:00,chat,"Der Artikel passt nicht, ich will ihn zurückschicken.",gdpr
+T0388,44,2025-07-17T10:00:00,phone,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 5092184,delivery
+T0389,1514,2025-02-13T02:00:00,phone,Wann kommt die Bestellung 55304?,damage
+T0390,2641,2025-04-23T05:00:00,email,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 4580350,return
+T0391,1530,2026-07-06T18:00:00,phone,"Meine Lieferung ist nicht angekommen, Bestellung 51709.",
+T0392,692,2025-11-02T06:00:00,phone,"Bitte Rückruf unter 0664 4021830, es geht um Bestellung 55789.",invoice
+T0393,370,2025-08-07T09:00:00,chat,"Der Artikel passt nicht, ich will ihn zurückschicken.",invoice
+T0394,1499,2025-10-04T20:00:00,chat,Rechnung bitte an kunde288@mail.example schicken.,praise
+T0395,1562,2026-06-29T19:00:00,email,"Super Service, danke!",return
+T0396,136,2025-07-19T12:00:00,phone,Rechnung bitte an kunde1574@mail.example schicken.,delivery
+T0397,966,2026-06-11T21:00:00,email,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde402@mail.example,return
+T0398,262,2025-08-11T05:00:00,phone,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde2633@mail.example,delivery
+T0399,2036,2026-05-11T11:00:00,email,"Der Artikel passt nicht, ich will ihn zurückschicken.",gdpr
+T0400,777,2026-06-11T13:00:00,chat,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 7286614,gdpr
+T0401,2087,2026-01-16T12:00:00,chat,"Bitte Rückruf unter 0664 7515755, es geht um Bestellung 53877.",return
+T0402,929,2026-05-03T05:00:00,email,"Bitte Rückruf unter 0664 3599117, es geht um Bestellung 55821.",
+T0403,1075,2025-07-18T16:00:00,chat,"Bitte Rückruf unter 0664 9071387, es geht um Bestellung 53926.",praise
+T0404,46,2025-09-24T15:00:00,chat,"Meine Lieferung ist nicht angekommen, Bestellung 54094.",gdpr
+T0405,2013,2025-10-28T23:00:00,phone,"Super Service, danke!",delivery
+T0406,2664,2025-03-31T19:00:00,email,"Der Artikel passt nicht, ich will ihn zurückschicken.",delivery
+T0407,133,2025-03-02T01:00:00,phone,"Meine Lieferung ist nicht angekommen, Bestellung 51409.",
+T0408,2407,2025-05-27T20:00:00,email,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 2735914,return
+T0409,2413,2025-10-06T16:00:00,phone,"Der Artikel passt nicht, ich will ihn zurückschicken.",invoice
+T0410,2160,2025-01-11T08:00:00,email,"Bitte Rückruf unter 0664 1903205, es geht um Bestellung 54391.",invoice
+T0411,722,2025-12-30T14:00:00,email,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 8831366,praise
+T0412,994,2025-02-23T06:00:00,email,Rechnung bitte an kunde1906@mail.example schicken.,delivery
+T0413,2616,2025-01-03T09:00:00,phone,"Super Service, danke!",return
+T0414,1369,2026-06-26T08:00:00,chat,Wann kommt die Bestellung 54881?,damage
+T0415,1543,2026-08-30T18:00:00,phone,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 6762710,invoice
+T0416,1643,2025-11-29T06:00:00,phone,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 8833205,return
+T0417,522,2025-12-28T10:00:00,chat,Rechnung bitte an kunde2292@mail.example schicken.,delivery
+T0418,773,2026-03-11T21:00:00,chat,"Meine Lieferung ist nicht angekommen, Bestellung 51711.",damage
+T0419,166,2026-01-12T16:00:00,phone,"Bitte Rückruf unter 0664 4443633, es geht um Bestellung 52611.",
+T0420,1944,2025-03-06T17:00:00,email,"Super Service, danke!",
+T0421,462,2025-03-19T20:00:00,phone,Rechnung bitte an kunde1966@mail.example schicken.,return
+T0422,1493,2025-07-24T19:00:00,phone,"Bitte Rückruf unter 0664 8531091, es geht um Bestellung 54582.",damage
+T0423,449,2025-08-31T20:00:00,phone,Rechnung bitte an kunde539@mail.example schicken.,delivery
+T0424,1985,2025-12-18T09:00:00,phone,"Meine Lieferung ist nicht angekommen, Bestellung 55331.",damage
+T0425,623,2025-04-26T12:00:00,chat,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 9616070,damage
+T0426,203,2025-12-06T12:00:00,phone,"Meine Lieferung ist nicht angekommen, Bestellung 53502.",invoice
+T0427,1794,2026-05-06T16:00:00,phone,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 8757028,delivery
+T0428,2299,2025-06-28T04:00:00,phone,Rechnung bitte an kunde2615@mail.example schicken.,return
+T0429,112,2025-12-23T10:00:00,chat,"Super Service, danke!",
+T0430,2970,2025-02-20T10:00:00,email,Rechnung bitte an kunde2007@mail.example schicken.,damage
+T0431,1968,2026-01-05T03:00:00,chat,Rechnung bitte an kunde1051@mail.example schicken.,damage
+T0432,2044,2026-03-14T21:00:00,chat,Wann kommt die Bestellung 51102?,damage
+T0433,2960,2025-08-15T22:00:00,email,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde2486@mail.example,
+T0434,2823,2025-02-02T12:00:00,chat,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde1581@mail.example,invoice
+T0435,2132,2025-01-24T19:00:00,email,Rechnung bitte an kunde2388@mail.example schicken.,return
+T0436,933,2026-06-16T11:00:00,email,"Der Artikel passt nicht, ich will ihn zurückschicken.",delivery
+T0437,1074,2026-02-12T10:00:00,phone,"Bitte Rückruf unter 0664 3933175, es geht um Bestellung 51352.",gdpr
+T0438,492,2025-05-27T17:00:00,phone,Rechnung bitte an kunde1796@mail.example schicken.,return
+T0439,2782,2026-06-03T18:00:00,phone,Wann kommt die Bestellung 53320?,praise
+T0440,2817,2026-08-13T22:00:00,email,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 9235929,invoice
+T0441,1470,2025-08-31T16:00:00,phone,Rechnung bitte an kunde1801@mail.example schicken.,praise
+T0442,73,2026-03-01T05:00:00,chat,Rechnung bitte an kunde1444@mail.example schicken.,delivery
+T0443,2497,2025-08-20T01:00:00,chat,"Super Service, danke!",
+T0444,541,2025-08-10T14:00:00,chat,"Der Artikel passt nicht, ich will ihn zurückschicken.",
+T0445,2470,2025-03-19T09:00:00,phone,"Der Artikel passt nicht, ich will ihn zurückschicken.",invoice
+T0446,2040,2026-01-23T23:00:00,email,Wann kommt die Bestellung 53559?,
+T0447,2736,2025-12-14T08:00:00,phone,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 2124700,invoice
+T0448,2311,2025-09-12T03:00:00,chat,"Super Service, danke!",
+T0449,2242,2025-01-12T06:00:00,email,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde472@mail.example,
+T0450,59,2026-04-18T20:00:00,email,"Meine Lieferung ist nicht angekommen, Bestellung 54211.",
+T0451,2196,2026-04-27T18:00:00,phone,"Meine Lieferung ist nicht angekommen, Bestellung 53229.",delivery
+T0452,495,2025-04-07T11:00:00,chat,"Der Artikel passt nicht, ich will ihn zurückschicken.",delivery
+T0453,529,2026-06-24T05:00:00,email,"Bitte Rückruf unter 0664 5549534, es geht um Bestellung 53970.",delivery
+T0454,74,2025-05-26T18:00:00,phone,"Der Artikel passt nicht, ich will ihn zurückschicken.",return
+T0455,354,2025-06-22T06:00:00,phone,"Meine Lieferung ist nicht angekommen, Bestellung 55662.",praise
+T0456,1953,2025-07-31T17:00:00,phone,"Bitte Rückruf unter 0664 5150151, es geht um Bestellung 51383.",return
+T0457,1630,2025-04-25T01:00:00,chat,Wann kommt die Bestellung 50395?,damage
+T0458,1678,2026-08-02T08:00:00,chat,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde1974@mail.example,delivery
+T0459,485,2026-04-28T17:00:00,phone,"Bitte Rückruf unter 0664 9568048, es geht um Bestellung 51906.",invoice
+T0460,2539,2026-04-05T20:00:00,chat,"Der Artikel passt nicht, ich will ihn zurückschicken.",invoice
+T0461,114,2026-05-25T21:00:00,phone,"Super Service, danke!",invoice
+T0462,2705,2025-08-30T06:00:00,phone,"Super Service, danke!",damage
+T0463,190,2026-05-07T17:00:00,email,Rechnung bitte an kunde1746@mail.example schicken.,delivery
+T0464,1203,2025-12-03T20:00:00,chat,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 2024531,praise
+T0465,316,2026-09-09T04:00:00,chat,"Meine Lieferung ist nicht angekommen, Bestellung 50971.",return
+T0466,430,2026-06-15T14:00:00,email,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 9155242,
+T0467,835,2025-11-22T08:00:00,phone,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde1620@mail.example,invoice
+T0468,806,2025-12-01T02:00:00,chat,"Der Artikel passt nicht, ich will ihn zurückschicken.",damage
+T0469,256,2025-05-01T09:00:00,email,"Bitte Rückruf unter 0664 2050081, es geht um Bestellung 55165.",delivery
+T0470,2334,2025-01-06T15:00:00,email,"Meine Lieferung ist nicht angekommen, Bestellung 55579.",damage
+T0471,1985,2026-02-06T08:00:00,chat,"Der Artikel passt nicht, ich will ihn zurückschicken.",
+T0472,783,2026-02-24T17:00:00,chat,"Der Artikel passt nicht, ich will ihn zurückschicken.",delivery
+T0473,2140,2026-02-05T22:00:00,chat,"Der Artikel passt nicht, ich will ihn zurückschicken.",return
+T0474,1988,2025-06-09T03:00:00,chat,"Bitte Rückruf unter 0664 4186356, es geht um Bestellung 51354.",invoice
+T0475,1677,2026-04-14T01:00:00,chat,"Der Artikel passt nicht, ich will ihn zurückschicken.",delivery
+T0476,1535,2025-09-27T10:00:00,chat,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde2361@mail.example,damage
+T0477,1395,2025-01-09T17:00:00,phone,"Super Service, danke!",delivery
+T0478,868,2025-08-06T04:00:00,chat,"Meine Lieferung ist nicht angekommen, Bestellung 50085.",delivery
+T0479,2373,2025-08-12T01:00:00,chat,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde933@mail.example,invoice
+T0480,631,2026-01-23T11:00:00,email,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde2288@mail.example,invoice
+T0481,193,2026-03-17T18:00:00,chat,"Meine Lieferung ist nicht angekommen, Bestellung 52530.",damage
+T0482,2459,2025-06-10T19:00:00,email,Rechnung bitte an kunde293@mail.example schicken.,delivery
+T0483,2889,2026-08-05T03:00:00,email,"Der Artikel passt nicht, ich will ihn zurückschicken.",gdpr
+T0484,1621,2025-10-17T17:00:00,chat,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde1745@mail.example,praise
+T0485,2897,2025-11-01T18:00:00,phone,"Bitte Rückruf unter 0664 8812562, es geht um Bestellung 54919.",delivery
+T0486,421,2025-10-19T17:00:00,email,"Der Artikel passt nicht, ich will ihn zurückschicken.",damage
+T0487,2193,2025-03-30T10:00:00,phone,"Bitte Rückruf unter 0664 2539084, es geht um Bestellung 53294.",delivery
+T0488,1244,2025-08-18T06:00:00,phone,Wann kommt die Bestellung 55091?,invoice
+T0489,1912,2026-08-25T23:00:00,phone,"Super Service, danke!",return
+T0490,1376,2025-03-20T20:00:00,email,Wann kommt die Bestellung 55303?,damage
+T0491,1070,2025-09-17T22:00:00,phone,"Super Service, danke!",invoice
+T0492,690,2025-09-02T13:00:00,phone,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 1128722,praise
+T0493,1028,2025-03-01T00:00:00,chat,"Bitte Rückruf unter 0664 8785877, es geht um Bestellung 50102.",invoice
+T0494,518,2026-06-02T14:00:00,chat,"Meine Lieferung ist nicht angekommen, Bestellung 52401.",invoice
+T0495,1392,2026-07-14T03:00:00,email,Wann kommt die Bestellung 52250?,
+T0496,1912,2025-08-14T21:00:00,email,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde702@mail.example,delivery
+T0497,34,2025-08-18T08:00:00,phone,Wann kommt die Bestellung 51631?,praise
+T0498,2013,2025-07-19T23:00:00,email,"Super Service, danke!",praise
+T0499,1835,2025-02-02T00:00:00,phone,Wann kommt die Bestellung 50877?,praise
+T0500,2862,2025-11-13T03:00:00,phone,"Der Artikel passt nicht, ich will ihn zurückschicken.",
+T0501,1572,2025-04-17T17:00:00,chat,"Meine Lieferung ist nicht angekommen, Bestellung 54863.",damage
+T0502,1231,2025-01-22T15:00:00,email,"Meine Lieferung ist nicht angekommen, Bestellung 51055.",invoice
+T0503,2647,2026-02-25T01:00:00,email,"Bitte Rückruf unter 0664 8532383, es geht um Bestellung 51996.",return
+T0504,1938,2025-06-19T12:00:00,chat,"Bitte Rückruf unter 0664 5150028, es geht um Bestellung 54258.",delivery
+T0505,1862,2025-09-09T02:00:00,chat,"Super Service, danke!",delivery
+T0506,2297,2025-07-12T17:00:00,chat,"Meine Lieferung ist nicht angekommen, Bestellung 52662.",damage
+T0507,415,2025-10-10T09:00:00,phone,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde274@mail.example,delivery
+T0508,509,2025-11-14T06:00:00,chat,"Super Service, danke!",
+T0509,1433,2026-07-28T03:00:00,chat,"Der Artikel passt nicht, ich will ihn zurückschicken.",invoice
+T0510,2373,2026-01-22T11:00:00,chat,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde2477@mail.example,damage
+T0511,1506,2026-01-15T05:00:00,phone,"Meine Lieferung ist nicht angekommen, Bestellung 51080.",damage
+T0512,2881,2025-04-19T14:00:00,phone,"Super Service, danke!",invoice
+T0513,2178,2026-09-03T20:00:00,email,Rechnung bitte an kunde1660@mail.example schicken.,delivery
+T0514,508,2026-08-27T15:00:00,email,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde925@mail.example,praise
+T0515,2826,2025-05-11T23:00:00,chat,Wann kommt die Bestellung 50286?,damage
+T0516,140,2026-07-13T09:00:00,phone,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 9440032,return
+T0517,1742,2026-04-19T23:00:00,chat,"Der Artikel passt nicht, ich will ihn zurückschicken.",praise
+T0518,2105,2026-07-20T06:00:00,phone,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde2134@mail.example,return
+T0519,2395,2025-06-03T18:00:00,chat,Rechnung bitte an kunde449@mail.example schicken.,gdpr
+T0520,2480,2025-05-11T18:00:00,chat,"Super Service, danke!",return
+T0521,2909,2025-05-27T08:00:00,phone,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 5422706,praise
+T0522,2287,2026-04-10T08:00:00,email,Wann kommt die Bestellung 50342?,invoice
+T0523,1507,2025-03-30T07:00:00,phone,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde1975@mail.example,delivery
+T0524,1767,2025-07-08T02:00:00,phone,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 5740314,delivery
+T0525,1759,2025-10-17T21:00:00,email,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde2081@mail.example,return
+T0526,2094,2025-12-13T05:00:00,phone,"Super Service, danke!",damage
+T0527,321,2025-12-27T23:00:00,email,"Der Artikel passt nicht, ich will ihn zurückschicken.",return
+T0528,426,2025-04-05T22:00:00,phone,"Super Service, danke!",gdpr
+T0529,2728,2025-12-08T16:00:00,email,"Meine Lieferung ist nicht angekommen, Bestellung 51495.",
+T0530,312,2026-09-02T03:00:00,phone,"Bitte Rückruf unter 0664 4848756, es geht um Bestellung 51674.",
+T0531,323,2025-11-09T20:00:00,chat,"Bitte Rückruf unter 0664 7208649, es geht um Bestellung 53805.",return
+T0532,2973,2025-10-26T08:00:00,email,Rechnung bitte an kunde2962@mail.example schicken.,delivery
+T0533,1665,2026-03-06T19:00:00,phone,"Super Service, danke!",
+T0534,361,2025-02-27T11:00:00,email,"Super Service, danke!",damage
+T0535,466,2025-04-16T18:00:00,chat,"Meine Lieferung ist nicht angekommen, Bestellung 52525.",
+T0536,733,2025-11-17T07:00:00,email,Wann kommt die Bestellung 53904?,delivery
+T0537,1887,2026-01-19T17:00:00,chat,"Super Service, danke!",return
+T0538,837,2025-06-14T17:00:00,phone,"Bitte Rückruf unter 0664 2991138, es geht um Bestellung 55970.",
+T0539,2003,2026-06-04T15:00:00,chat,"Super Service, danke!",delivery
+T0540,1475,2025-11-19T18:00:00,chat,Wann kommt die Bestellung 50462?,delivery
+T0541,1170,2025-10-27T17:00:00,phone,"Super Service, danke!",praise
+T0542,2038,2025-07-04T21:00:00,chat,Wann kommt die Bestellung 51628?,return
+T0543,1395,2026-07-11T03:00:00,email,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 7844927,damage
+T0544,265,2025-06-11T02:00:00,phone,"Meine Lieferung ist nicht angekommen, Bestellung 54089.",return
+T0545,2653,2026-02-25T09:00:00,phone,Rechnung bitte an kunde604@mail.example schicken.,delivery
+T0546,466,2025-07-20T18:00:00,email,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 8172918,damage
+T0547,2072,2026-04-08T04:00:00,phone,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde311@mail.example,invoice
+T0548,1253,2025-08-29T01:00:00,email,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde9@mail.example,damage
+T0549,2024,2025-12-17T02:00:00,chat,"Bitte Rückruf unter 0664 1562149, es geht um Bestellung 52734.",praise
+T0550,2586,2025-04-12T15:00:00,phone,"Bitte Rückruf unter 0664 4914805, es geht um Bestellung 51689.",return
+T0551,380,2026-09-09T11:00:00,email,Wann kommt die Bestellung 52994?,invoice
+T0552,1716,2025-12-14T05:00:00,chat,Rechnung bitte an kunde2832@mail.example schicken.,praise
+T0553,161,2025-10-23T02:00:00,phone,Rechnung bitte an kunde2719@mail.example schicken.,damage
+T0554,908,2025-06-26T03:00:00,chat,Rechnung bitte an kunde665@mail.example schicken.,invoice
+T0555,2657,2026-02-05T07:00:00,chat,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 3534605,delivery
+T0556,2065,2025-12-08T22:00:00,phone,"Meine Lieferung ist nicht angekommen, Bestellung 54848.",return
+T0557,2857,2026-02-05T15:00:00,phone,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde1988@mail.example,
+T0558,880,2026-08-15T08:00:00,phone,"Super Service, danke!",return
+T0559,1656,2026-06-13T11:00:00,phone,Wann kommt die Bestellung 53477?,gdpr
+T0560,2581,2026-03-10T23:00:00,chat,"Super Service, danke!",invoice
+T0561,329,2026-07-28T20:00:00,phone,Rechnung bitte an kunde1768@mail.example schicken.,return
+T0562,2127,2025-02-04T22:00:00,email,"Meine Lieferung ist nicht angekommen, Bestellung 55792.",delivery
+T0563,1595,2026-05-22T16:00:00,email,Rechnung bitte an kunde1924@mail.example schicken.,damage
+T0564,2936,2025-10-03T04:00:00,phone,"Der Artikel passt nicht, ich will ihn zurückschicken.",invoice
+T0565,1595,2025-06-27T04:00:00,email,"Der Artikel passt nicht, ich will ihn zurückschicken.",return
+T0566,710,2026-06-27T15:00:00,email,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde2579@mail.example,return
+T0567,914,2025-10-28T02:00:00,email,"Der Artikel passt nicht, ich will ihn zurückschicken.",delivery
+T0568,516,2026-06-10T04:00:00,chat,Rechnung bitte an kunde1799@mail.example schicken.,delivery
+T0569,2756,2026-03-19T09:00:00,chat,"Meine Lieferung ist nicht angekommen, Bestellung 52467.",invoice
+T0570,526,2025-07-23T18:00:00,phone,Wann kommt die Bestellung 54247?,delivery
+T0571,447,2026-03-06T11:00:00,email,"Der Artikel passt nicht, ich will ihn zurückschicken.",delivery
+T0572,2180,2025-10-04T07:00:00,chat,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde720@mail.example,
+T0573,846,2025-02-24T09:00:00,chat,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde1438@mail.example,invoice
+T0574,768,2025-05-06T10:00:00,chat,"Meine Lieferung ist nicht angekommen, Bestellung 55129.",delivery
+T0575,2288,2025-09-01T17:00:00,chat,Rechnung bitte an kunde599@mail.example schicken.,delivery
+T0576,2897,2026-07-03T03:00:00,chat,Rechnung bitte an kunde2484@mail.example schicken.,damage
+T0577,794,2026-05-27T01:00:00,email,Wann kommt die Bestellung 55275?,return
+T0578,1713,2025-03-18T07:00:00,email,"Meine Lieferung ist nicht angekommen, Bestellung 53575.",damage
+T0579,2501,2025-12-20T02:00:00,email,Wann kommt die Bestellung 51453?,invoice
+T0580,2247,2026-04-10T21:00:00,email,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 1329715,delivery
+T0581,417,2025-12-10T23:00:00,phone,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 8256304,delivery
+T0582,1493,2025-08-26T12:00:00,chat,"Der Artikel passt nicht, ich will ihn zurückschicken.",delivery
+T0583,227,2025-01-06T15:00:00,chat,"Meine Lieferung ist nicht angekommen, Bestellung 51927.",
+T0584,1893,2025-09-12T04:00:00,email,Ich möchte meine Daten löschen lassen. Meine E-Mail: kunde728@mail.example,praise
+T0585,2146,2025-04-28T18:00:00,phone,Rechnung bitte an kunde1466@mail.example schicken.,invoice
+T0586,430,2025-09-09T01:00:00,phone,"Der Artikel passt nicht, ich will ihn zurückschicken.",invoice
+T0587,369,2025-10-01T23:00:00,email,Wann kommt die Bestellung 52043?,invoice
+T0588,2051,2026-06-04T00:00:00,phone,"Meine Lieferung ist nicht angekommen, Bestellung 50616.",gdpr
+T0589,432,2026-07-29T17:00:00,email,Wann kommt die Bestellung 55792?,delivery
+T0590,2726,2025-06-15T22:00:00,chat,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 5701154,delivery
+T0591,1466,2026-06-26T07:00:00,phone,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 6764210,gdpr
+T0592,1157,2026-02-03T12:00:00,chat,"Super Service, danke!",invoice
+T0593,2911,2025-07-03T13:00:00,chat,"Super Service, danke!",return
+T0594,2464,2025-03-05T21:00:00,chat,Rechnung bitte an kunde69@mail.example schicken.,damage
+T0595,1081,2025-02-26T01:00:00,chat,Die Vase war kaputt. Bitte rufen Sie mich an: 0664 2534807,delivery
+T0596,456,2025-08-17T14:00:00,email,"Bitte Rückruf unter 0664 4500684, es geht um Bestellung 54957.",
+T0597,1270,2025-03-06T14:00:00,chat,"Super Service, danke!",return
+T0598,1879,2026-08-24T21:00:00,chat,"Meine Lieferung ist nicht angekommen, Bestellung 51238.",delivery
+T0599,2226,2026-02-14T11:00:00,chat,Wann kommt die Bestellung 54668?,
+T0600,533,2025-01-27T05:00:00,phone,"Meine Lieferung ist nicht angekommen, Bestellung 54382.",praise
