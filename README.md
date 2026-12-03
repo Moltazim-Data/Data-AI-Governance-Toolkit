@@ -1,6 +1,6 @@
 # Data & AI Governance Toolkit
 
-[![tests](https://github.com/Moltazim-Data/data-ai-governance-toolkit/actions/workflows/tests.yml/badge.svg)](https://github.com/Moltazim-Data/data-ai-governance-toolkit/actions/workflows/tests.yml) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+[![tests](https://github.com/Moltazim-Data/Data-AI-Governance-Toolkit/actions/workflows/tests.yml/badge.svg)](https://github.com/Moltazim-Data/Data-AI-Governance-Toolkit/actions/workflows/tests.yml) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
 
 > Practice project: an automated governance check for the data and AI systems of a fictional Vienna online shop (*Donaumarkt*, same company as my [dbt data warehouse](https://github.com/Moltazim-Data/dbt-ecommerce-data-warehouse)). It builds a **data catalog**, finds **personal data** (also inside free text), **classifies** every dataset, validates **data contracts**, scores **data quality** and checks every **AI system** against **GDPR** and the **EU AI Act** – with model cards and a GDPR record of processing generated automatically.
 
